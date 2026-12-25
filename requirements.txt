@@ -1,0 +1,10 @@
+# Run with Python 3.9 and Java 8 or 11
+pyspark==3.1.2
+numpy==1.20.3
+scipy==1.6.2
+pymannkendall==1.4.3
+pandas<2
+statsmodels<0.14
+scikit-learn<1.2
+matplotlib<3.7
+jupyter
